@@ -4,8 +4,8 @@
 [![rank](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/zhexuecao/makefun-one-percent-last-line-5ede/rank.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
 [![reward](https://make.fun/badge/u-luna-dev-one-percent-one-last-line-5ede3de4/zhexuecao/makefun-one-percent-last-line-5ede/reward.svg)](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4)
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4): one dramatic, funny final line from a phone clinging to 1 percent battery.
+The dramatic final words of a phone clinging to its last percent of battery, entered in the [make.fun bounty](https://make.fun/bounty/u-luna-dev-one-percent-one-last-line-5ede3de4).
 
-`main.py` writes the line to `/output/entry.txt` (UTF-8, under 160 characters).
+Running `main.py` writes that one line as UTF-8 text to `/output/entry.txt`, under the 160-character limit.
 
 Repository: `zhexuecao/makefun-one-percent-last-line-5ede`
