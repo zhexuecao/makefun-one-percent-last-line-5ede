@@ -1,3 +1,5 @@
+"""Write the one-percent phone's last line to the entry file."""
+
 import os
 
 LINE = (
